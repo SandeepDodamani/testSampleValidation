@@ -1,5 +1,4 @@
 import $ from "jquery";
-// QA BREEZEAI-1559 test cases for jQuery .load()
 function ac1a() { $("#ac1a").load("/ac1a/plain"); }
 function ac1b() { $("#ac1b").load("/ac1b/callback", function () { console.log("done"); }); }
 function ac1c() { $("#ac1c").load("/ac1c/arrow", () => {}); }
